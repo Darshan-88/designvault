@@ -17,4 +17,8 @@ Developed an interactive design-token playground with CSS custom properties, acc
 ## Interview points
 Discuss CSS variables, component theming, WCAG relative luminance and contrast, Clipboard API fallback, browser storage and responsive design.
 
-Deployment: pending verification. Browser interaction tests: pending.
+## Links
+- Production: https://designvault-silk.vercel.app
+- Source: https://github.com/Darshan-88/designvault
+
+Vercel reported READY for the production deployment of the application. Direct public HTTP/browser interaction and responsive layout tests have not been independently verified. Developer footer links confirmed in committed source.
